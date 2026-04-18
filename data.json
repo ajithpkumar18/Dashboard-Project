@@ -1,0 +1,234 @@
+{
+	"sidebarData": [
+		{ "icon": "bi-grid-fill", "label": "Dashboard", "active": false },
+		{ "icon": "bi-speedometer2", "label": "Meetings", "active": true },
+		{ "icon": "bi-person-fill", "label": "Profile", "active": false },
+		{ "icon": "bi-bar-chart-fill", "label": "Statistics", "active": false },
+		{ "icon": "bi-trophy-fill", "label": "Feed", "active": false },
+		{ "icon": "bi-journal-text", "label": "Tasks", "active": false },
+		{ "icon": "bi-chat-dots-fill", "label": "Messages", "active": false },
+		{
+			"icon": "bi-clipboard2-check-fill",
+			"label": "Projects",
+			"active": false
+		},
+		{ "icon": "bi-question-circle", "label": "Help", "active": false }
+	],
+	"statsData": [
+		{
+			"icon": "bi-camera-video-fill",
+			"label": "Todays Meeting",
+			"value": 12,
+			"colorClass": "green"
+		},
+		{
+			"icon": "bi-clipboard2-check",
+			"label": "Todays Task",
+			"value": 12,
+			"colorClass": "purple"
+		},
+		{
+			"icon": "bi-hourglass-split",
+			"label": "Total Pending task",
+			"value": 12,
+			"colorClass": "orange"
+		},
+		{
+			"icon": "bi-calendar-check",
+			"label": "Todays Meeting",
+			"value": 12,
+			"colorClass": "blue"
+		}
+	],
+	"todoData": [
+		{
+			"name": "Design Task Management …",
+			"meta": "Task Management • By: Deepa Ma'am",
+			"freq": "daily",
+			"starred": true
+		},
+		{
+			"name": "Design Wire frame",
+			"meta": "Task Management • By: Gourav sir",
+			"freq": "weekly",
+			"starred": false
+		},
+		{
+			"name": "Scope Document",
+			"meta": "Task Management • By: Gourav sir",
+			"freq": "monthly",
+			"starred": false
+		},
+		{
+			"name": "Document Creation",
+			"meta": "Task Management • By: Gourav sir",
+			"freq": "yearly",
+			"starred": false
+		}
+	],
+	"meetingData": [
+		{
+			"name": "Team Stand-up Meeting",
+			"time": "09:15 AM – 09:15 AM",
+			"duration": "70 min"
+		},
+		{
+			"name": "Discussion with Client",
+			"time": "10:30 PM – 11:15 AM",
+			"duration": "70 min"
+		},
+		{
+			"name": "Interview Front end Developer",
+			"time": "11:30 PM – 01:00 PM",
+			"duration": "70 min"
+		}
+	],
+	"projectsData": [
+		{
+			"name": "Update Employee Contact ..",
+			"desc": "Ensure all employee contact details are up-to-date in the ESS portal...",
+			"time": "09:30 PM – 10:00 AM",
+			"progress": 62,
+			"status": "Progress",
+			"avatars": [
+				{ "letter": "A", "color": "#8b5cf6" },
+				{ "letter": "B", "color": "#f97316" },
+				{ "letter": "C", "color": "#22c55e" }
+			],
+			"tasks": 12,
+			"activities": 86
+		},
+		{
+			"name": "Approve Leave Requests",
+			"desc": "Review and approve pending leave applications submitted via the ESS portal...",
+			"time": "09:30 PM – 10:00 AM",
+			"progress": 100,
+			"status": "Complete",
+			"avatars": [
+				{ "letter": "D", "color": "#ef4444" },
+				{ "letter": "E", "color": "#0ea5e9" },
+				{ "letter": "F", "color": "#eab308" }
+			],
+			"tasks": 12,
+			"activities": 86
+		}
+	],
+	"reviewData": [
+		{
+			"name": "Design Task Management …",
+			"submitted": "Yesterday",
+			"to": "Deepa Ma'am",
+			"statusClass": "submitted",
+			"statusText": "Submitted"
+		},
+		{
+			"name": "Design Wire frame",
+			"submitted": "Yesterday",
+			"to": "Gourav sir",
+			"statusClass": "submitted",
+			"statusText": "Submitted"
+		},
+		{
+			"name": "Scope Document",
+			"submitted": "Yesterday",
+			"to": "Gourav sir",
+			"statusClass": "submitted",
+			"statusText": "Submitted"
+		},
+		{
+			"name": "Document Creation",
+			"submitted": "Yesterday",
+			"to": "Gourav sir",
+			"statusClass": "submitted",
+			"statusText": "Submitted"
+		},
+		{
+			"name": "User Experience Research",
+			"submitted": "Today",
+			"to": "Deepa Ma'am",
+			"statusClass": "review",
+			"statusText": "In Review"
+		},
+		{
+			"name": "Prototype Development",
+			"submitted": "Today",
+			"to": "Aditya sir",
+			"statusClass": "review",
+			"statusText": "In Review"
+		},
+		{
+			"name": "Usability Testing Report",
+			"submitted": "Today",
+			"to": "Deepa Ma'am",
+			"statusClass": "review",
+			"statusText": "In Review"
+		},
+		{
+			"name": "Design System Documentation",
+			"submitted": "Today",
+			"to": "Gourav sir",
+			"statusClass": "review",
+			"statusText": "In Review"
+		}
+	],
+	"feedData": [
+		{ "type": "date", "date": "Thursday, 26 Jun" },
+
+		{
+			"type": "item",
+			"title": "New Task Assigned",
+			"body": "You have been assigned a new task...",
+			"meta": "By: Ramesh Pandey | 12:32",
+			"unread": true
+		},
+
+		{
+			"type": "item",
+			"title": "Travel management reached a Milestone",
+			"body": "Agenda of the meeting will come here...",
+			"meta": "System generated | 12:32",
+			"emoji": "🎉"
+		},
+
+		{ "type": "date", "date": "Wednesday, 25 Jun" },
+
+		{
+			"type": "item",
+			"title": "Task Approved",
+			"body": "Your AppXchange task has been approved.",
+			"meta": "By: Ramnee Ma'am | 14:27"
+		},
+		{ "type": "date", "date": "Wednesday, 25 Jun" },
+
+		{
+			"type": "item",
+			"title": "Task Approved",
+			"body": "Your AppXchange task has been approved.",
+			"meta": "By: Ramnee Ma'am | 14:27"
+		},
+		{ "type": "date", "date": "Wednesday, 25 Jun" },
+
+		{
+			"type": "item",
+			"title": "Task Approved",
+			"body": "Your AppXchange task has been approved.",
+			"meta": "By: Ramnee Ma'am | 14:27"
+		},
+		{ "type": "date", "date": "Wednesday, 25 Jun" },
+
+		{
+			"type": "item",
+			"title": "Task Approved",
+			"body": "Your AppXchange task has been approved.",
+			"meta": "By: Ramnee Ma'am | 14:27"
+		},
+		{ "type": "date", "date": "Wednesday, 25 Jun" },
+
+		{
+			"type": "item",
+			"title": "Task Approved",
+			"body": "Your AppXchange task has been approved.",
+			"meta": "By: Ramnee Ma'am | 14:27"
+		}
+	]
+}
